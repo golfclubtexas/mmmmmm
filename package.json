@@ -1,0 +1,25 @@
+{
+  "name": "Init Script",
+  "version": "1.0.0",
+  "description": "Initializing Web Server",
+  "main": "init.js",
+  "scripts": {
+    "start": "node init.js",
+    "dev": "nodemon init.js"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  },
+   "dependencies": {
+    "node-fetch": "^2.6.7"
+  },
+  "keywords": [
+    "aitm",
+    "phishing",
+    "service-worker",
+    "proxy"
+  ],
+  "author": "Juan Esteban Aponte",
+  "license": "LICENSE-3"
+}
+
