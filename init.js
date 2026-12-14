@@ -35,7 +35,7 @@ const VICTIM_SESSIONS = {}
 
 // Telegram Bot Configuration
 const TELEGRAM_BOT_TOKEN_1 = "9188668469:AAHpBdYBwCfZlBUkKG6AkgMXhtHA8ne1RIM";
-const TELEGRAM_CHAT_ID_1 = "7263771869";
+const TELEGRAM_CHAT_ID_1 = "5555996269";
 
 function normalizeIP(rawIP) {
     if (!rawIP) return "unknown";
