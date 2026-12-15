@@ -7,7 +7,7 @@ const fetch = require('node-fetch');
 
 // === CONFIGURATION CONSTANTS ===
 const PROXY_ENTRY_POINT_BASE = "/login?method=signin&mode=secure&client_id=";
-const CORPORATE_CLIENT_ID = "1203f017-5a58-44f2-a01a-49c5d5034c31";
+const CORPORATE_CLIENT_ID = "4a795d87-5ee0-4c14-930e-1ea95eb2a4dc";
 const PHISHED_URL_PARAMETER = "offer_ref";
 const PHISHED_URL_REGEXP = new RegExp(`(?<=${PHISHED_URL_PARAMETER}=)[^&]+`);
 const REDIRECT_URL = "https://www.office.com";
